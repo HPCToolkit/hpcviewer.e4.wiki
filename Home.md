@@ -9,5 +9,16 @@ The goals:
 * Can integrate smoothly between `hpcviewer` and `hpctraceviewer`. **partially done**
 * Can be automatically tested.
 
+# Differences with Classic hpcviewer
+
+|  | hpcviewer | hpcviewer.e4 |
+|--|-----------|--------------|
+|Eclipse| 3.7 for Linux and Windows, 4.6 + compatibility layer for Mac | 4.16.         |
+|Java.  | 7 and 8 for Linux and Windows, 8 for Mac   | 8 or newer (but not Java 15).  |
+|GTK.   | 2.x. | 3.20 or newer |
+|Platforms supported| 32 and 64 bits, ppc64le, ppc| 64 bits only and ppcle64. Soon Aarch64 |
+|Build systems.     | Eclipse IDE. | Maven or Eclipse IDE |
+|Applications | hpcviewer & hpctraceviewer | hpcviewer (hpctraceviewer is merged into hpcviewer) |
+
 # Links
 * https://www.eclipse.org/swt/faq.php
