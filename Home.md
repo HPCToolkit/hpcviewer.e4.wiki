@@ -21,4 +21,7 @@ The goals:
 |Applications | hpcviewer & hpctraceviewer | hpcviewer (hpctraceviewer is merged into hpcviewer) |
 
 # Links
+
 * https://www.eclipse.org/swt/faq.php
+* RCP Testing tool https://www.eclipse.org/rcptt/
+* UI functional testing tools https://www.eclipse.org/swtbot/
