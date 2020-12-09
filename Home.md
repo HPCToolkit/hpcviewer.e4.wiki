@@ -9,7 +9,7 @@ The goals:
 * Can integrate smoothly between `hpcviewer` and `hpctraceviewer`. **partially done**
 * Can be automatically tested.
 
-# Differences with Classic hpcviewer
+# Differences with the "classic" hpcviewer
 
 |  | hpcviewer | hpcviewer.e4 |
 |--|-----------|--------------|
@@ -22,6 +22,13 @@ The goals:
 
 # Links
 
+## Eclipse stuffs
 * https://www.eclipse.org/swt/faq.php
+
+## UI Test tools
 * RCP Testing tool https://www.eclipse.org/rcptt/
 * UI functional testing tools https://www.eclipse.org/swtbot/
+
+## Deployment
+* https://developer.apple.com/library/archive/documentation/Java/Conceptual/Java14Development/03-JavaDeployment/JavaDeployment.html
+* http://docs.oracle.com/javase/7/docs/technotes/guides/jweb/packagingAppsForMac.html
