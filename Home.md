@@ -1,13 +1,16 @@
 This is a pilot project of hpcviewer based on Eclipse 4, rewriting mostly from scratch. Some parts are portable without modification (like **hpcdata** plugin), many are heavily modified.
 Once stable, we may integrate into HPCToolkit spack build system.
 
-The goals:
-
-* Can work the latest version of Eclipse and newer version of Java (11 or newer). **done**
-* Can work with 4 platforms: Win32, Mac, Linux x86_64 and Linux ppcle64. **done**
-* Can be built easily with a command line (Maven) from Linux, Mac and Windows. **partially done**
-* Can integrate smoothly between `hpcviewer` and `hpctraceviewer`. **partially done**
+# Goals
+* Work the latest version of Eclipse and newer version of Java (11 or newer).
+  * Doesn't work with Eclipse 4.18 (2020.12) due to crash on ppc64le. 
+  * Eclipse prior 4.18 doesn't work well with Java 15.
+* Work with 4 platforms: Win32, Mac, Linux x86_64 and Linux ppcle64. 
+  * Built with with Eclipse 4.18 works well on Arm (aarch64). Need further tests.
+* Built with a command line (Maven) from Linux, Mac and Windows.
+* Integrate smoothly between `hpcviewer` and `hpctraceviewer.
 * Can be automatically tested.
+  * Candidate platform: [RCPTT](https://www.eclipse.org/rcptt/) and [SWTBot](https://www.eclipse.org/swtbot/)
 
 # Differences with the "classic" hpcviewer
 
