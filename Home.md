@@ -16,6 +16,7 @@ Once stable, we may integrate into HPCToolkit spack build system.
 
 |  | hpcviewer | hpcviewer.e4 |
 |--|-----------|--------------|
+|Repo.  | https://github.com/hpctoolkit/hpcviewer|https://github.com/hpctoolkit/hpcviewer.e4|
 |Eclipse| 3.7 for Linux and Windows, 4.6 + compatibility layer for Mac | 4.16.         |
 |Java.  | 7 and 8 for Linux and Windows, 8 for Mac   | 8 or newer (but not Java 15).  |
 |GTK.   | 2.x. | 3.20 or newer |
@@ -27,6 +28,9 @@ Once stable, we may integrate into HPCToolkit spack build system.
 
 ## Eclipse stuffs
 * https://www.eclipse.org/swt/faq.php
+* [Migrating from Eclipse 3.x to Eclipse 4 (e4)](https://www.eclipse.org/community/eclipse_newsletter/2013/february/article1.php)
+* [Migrating Eclipse 3.x plug-ins and RCP applications to Eclipse 4 - Tutoria](https://www.eclipse.org/community/eclipse_newsletter/2013/february/article3.php)
+* [Tutorial: How to migrate your Eclipse 3 into a Eclipse 4 application](https://jaxenter.com/eclipse-migration-tutorial-124527.html)
 
 ## UI Test tools
 * RCP Testing tool https://www.eclipse.org/rcptt/
