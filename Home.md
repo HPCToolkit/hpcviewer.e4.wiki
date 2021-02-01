@@ -26,7 +26,14 @@ Once stable, we may integrate into HPCToolkit spack build system.
 
 # Links
 
+* [Java tutorial](http://web.archive.org/web/20190815125800/https://docs.oracle.com/javase/tutorial/) by Oracle
+* [Maven in 5 minutes](http://web.archive.org/web/20190815125723/https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) by the Apache Software Foundation
+* [Version Control with Git](https://swcarpentry.github.io/git-novice/) - Software Carpentry lesson by Daisie Huang and Ivan Gonzalez1
+
+
 ## Eclipse stuffs
+* Eclipse Tycho for building plug-ins, OSGi bundles and Eclipse applications - Tutorial by Lars Vogel and Simon Scholz
+* Standard Widget Toolkit (SWT) for developing user interfaces in Eclipse-based applications
 * https://www.eclipse.org/swt/faq.php
 * [Migrating from Eclipse 3.x to Eclipse 4 (e4)](https://www.eclipse.org/community/eclipse_newsletter/2013/february/article1.php)
 * [Migrating Eclipse 3.x plug-ins and RCP applications to Eclipse 4 - Tutoria](https://www.eclipse.org/community/eclipse_newsletter/2013/february/article3.php)
